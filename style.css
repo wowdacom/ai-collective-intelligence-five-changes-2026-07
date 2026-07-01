@@ -1,0 +1,87 @@
+:root {
+  --tech-accent: #22d3ee;
+}
+
+.slidev-layout {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.section-tag {
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.slidev-layout h1 {
+  letter-spacing: -0.02em;
+}
+
+.section-tag {
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  font-size: 0.85rem;
+}
+
+.big-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 6rem;
+  font-weight: 700;
+  color: var(--tech-accent);
+  line-height: 1;
+  opacity: 0.9;
+}
+
+.callout {
+  border-left: 3px solid var(--tech-accent);
+  padding: 0.75rem 1.25rem;
+  background: rgba(34, 211, 238, 0.08);
+  border-radius: 0 8px 8px 0;
+}
+
+.img-placeholder {
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.35);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4em 1em;
+  border-radius: 9999px;
+  background: #111;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badge-same {
+  color: #fff;
+}
+
+.badge-changed {
+  color: var(--tech-accent);
+}
+
+.demo-box {
+  border: 1px dashed var(--tech-accent);
+  border-radius: 12px;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--tech-accent);
+  gap: 0.5rem;
+  text-align: center;
+}
