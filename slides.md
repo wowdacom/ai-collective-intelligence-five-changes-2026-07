@@ -17,11 +17,9 @@ transition: fade
 <div class="section-tag mt-6">OBSERVATIONS</div>
 
 <div @click="$slidev.nav.next" class="mt-12 py-1" hover:bg="white op-10">
-  按空白鍵繼續 <carbon:arrow-right />
+  Next <carbon:arrow-right />
 </div>
 
----
-layout: default
 ---
 
 # 今天想聊的事
@@ -37,14 +35,19 @@ layout: default
 </div>
 
 ---
-layout: default
----
 
-<div class="section-tag">00</div>
+# 書籍推薦
+
+<div class="flex">
+<img src="./assets/examples/book.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+<img src="./assets/examples/book2.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+</div>
+
+---
 
 # 與 AI 合作：先建立共同認知
 
-以 Ethan Mollick《共智時代》(Co-Intelligence) 提出的四個核心原則作為開場。
+以 Ethan Mollick《工作者的AI共智模式：讓AI成為第二專長，加速專業升級》(Co-Intelligence) 提出的四個核心原則作為開場。
 
 <div class="grid grid-cols-2 gap-4 mt-8">
   <div class="callout">永遠邀請 AI 上桌<br/><span class="text-sm opacity-70">Always invite AI to the table</span></div>
@@ -54,16 +57,16 @@ layout: default
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 <div class="big-num">01</div>
 
 # AI 開始接手哪些工作？
 
----
-layout: default
 ---
 
 <div class="section-tag">01</div>
@@ -78,21 +81,43 @@ layout: default
 </div>
 
 ---
-layout: default
+
+<div class="section-tag">01 · 案例 CASE STUDY</div>
+
+# 以 Claude Skills 為例
+
+把重複的工作流程寫成 Skill，AI 會自動判斷什麼時候該用、怎麼用。
+
+<div class="flex gap-2 mt-6">
+<img src="./assets/examples/skills-in-claude.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+<img src="./assets/examples/skills-practice.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+</div>
+
 ---
 
 <div class="section-tag">01 · 案例 CASE STUDY</div>
 
-# 以 gitea-map 為例
+# 以 gitea-mcp 為例
 
 一個實際導入 AI 工作流程的例子：把 Gitea 整合進 AI 工作流程的 MCP Server。
 
 ---
-layout: cover
-background: none
+
+Prompt:
+
+```
+請用 gitea-mcp 工具幫我抓取這個 issue 至 issue 資料夾，並儲存成 md 檔。
+```
+
+<br>
+<div class="flex gap-2">
+<img src="./assets/examples/gitea-mcp-use.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+<img src="./assets/examples/gitea-view-online.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+</div>
+
 ---
 
-# gitea-map
+# gitea-mcp
 
 將 Gitea 整合進 AI 工作流程的 MCP Server
 
@@ -101,13 +126,15 @@ background: none
 </div>
 
 ---
+
 layout: two-cols
 layoutClass: gap-8
+
 ---
 
-# gitea-map 是什麼？
+# gitea-mcp 是什麼？
 
-**gitea-map** 是一個 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) Server，讓 AI 助手能夠直接與 Gitea 倉庫互動。
+**gitea-mcp** 是一個 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) Server，讓 AI 助手能夠直接與 Gitea 倉庫互動。
 
 <br>
 
@@ -126,7 +153,7 @@ layoutClass: gap-8
 ### 支援三種模式
 
 ```
-gitea-map
+gitea-mcp
 ├── HTTP Mode     ← 傳統請求/回應
 ├── SSE Mode      ← 即時串流事件
 └── Studio Mode   ← 視覺化介面
@@ -137,15 +164,13 @@ gitea-map
 ### 快速安裝
 
 ```bash
-npx gitea-map --mode http
-npx gitea-map --mode sse
-npx gitea-map --mode studio
+npx gitea-mcp --mode http
+npx gitea-mcp --mode sse
+npx gitea-mcp --mode studio
 ```
 
 </div>
 
----
-layout: default
 ---
 
 # HTTP 模式
@@ -156,6 +181,7 @@ layout: default
 <div>
 
 ### 適合場景
+
 - CI/CD 流程整合
 - 腳本自動化呼叫
 - 無持久連線需求的環境
@@ -163,7 +189,7 @@ layout: default
 ### 啟動方式
 
 ```bash
-gitea-map --mode http \
+gitea-mcp --mode http \
   --port 3000 \
   --gitea-url https://gitea.example.com \
   --token YOUR_API_TOKEN
@@ -177,7 +203,7 @@ gitea-map --mode http \
 ```json
 {
   "mcpServers": {
-    "gitea-map": {
+    "gitea-mcp": {
       "transport": "http",
       "url": "http://localhost:3000/mcp"
     }
@@ -188,15 +214,13 @@ gitea-map --mode http \
 ### 運作流程
 
 ```
-Client → HTTP POST /mcp → gitea-map
+Client → HTTP POST /mcp → gitea-mcp
        ←   JSON Response  ←
 ```
 
 </div>
 </div>
 
----
-layout: default
 ---
 
 # SSE 模式
@@ -207,6 +231,7 @@ layout: default
 <div>
 
 ### 適合場景
+
 - 需要即時通知（Push Event）
 - 長時間執行的操作（如 CI 狀態追蹤）
 - 支援串流回應的 MCP 客戶端
@@ -214,7 +239,7 @@ layout: default
 ### 啟動方式
 
 ```bash
-gitea-map --mode sse \
+gitea-mcp --mode sse \
   --port 3001 \
   --gitea-url https://gitea.example.com \
   --token YOUR_API_TOKEN
@@ -228,7 +253,7 @@ gitea-map --mode sse \
 ```json
 {
   "mcpServers": {
-    "gitea-map": {
+    "gitea-mcp": {
       "transport": "sse",
       "url": "http://localhost:3001/sse"
     }
@@ -249,17 +274,16 @@ Client → GET /sse (保持連線)
 </div>
 
 ---
-layout: default
----
 
 # Studio 模式
 
-整合至 Claude.ai Studio，提供視覺化介面直接測試與使用 gitea-map 工具。
+整合至 Claude.ai Studio，提供視覺化介面直接測試與使用 gitea-mcp 工具。
 
 <div class="grid grid-cols-2 gap-6 mt-4">
 <div>
 
 ### 適合場景
+
 - 開發與測試階段
 - 非技術使用者操作
 - 在 Claude.ai 介面中直接使用
@@ -267,7 +291,7 @@ layout: default
 ### 啟動方式
 
 ```bash
-gitea-map --mode studio \
+gitea-mcp --mode studio \
   --gitea-url https://gitea.example.com \
   --token YOUR_API_TOKEN
 ```
@@ -282,13 +306,16 @@ Studio 模式會自動透過 `stdio` 與 Claude Desktop 或 Claude.ai 溝通。
 ```json
 {
   "mcpServers": {
-    "gitea-map": {
+    "gitea-mcp": {
       "command": "npx",
       "args": [
-        "gitea-map",
-        "--mode", "studio",
-        "--gitea-url", "https://gitea.example.com",
-        "--token", "YOUR_TOKEN"
+        "gitea-mcp",
+        "--mode",
+        "studio",
+        "--gitea-url",
+        "https://gitea.example.com",
+        "--token",
+        "YOUR_TOKEN"
       ]
     }
   }
@@ -299,17 +326,19 @@ Studio 模式會自動透過 `stdio` 與 Claude Desktop 或 Claude.ai 溝通。
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 # 三種模式比較
 
-| 模式 | 傳輸協定 | 連線方式 | 適用情境 |
-|------|---------|---------|---------|
-| **HTTP** | HTTP POST | 短連線，請求/回應 | 自動化腳本、CI/CD |
-| **SSE** | HTTP GET (EventStream) | 長連線，伺服器推送 | 即時通知、串流輸出 |
-| **Studio** | stdio | 行程間通訊 | Claude Desktop、本地開發 |
+| 模式       | 傳輸協定               | 連線方式           | 適用情境                 |
+| ---------- | ---------------------- | ------------------ | ------------------------ |
+| **HTTP**   | HTTP POST              | 短連線，請求/回應  | 自動化腳本、CI/CD        |
+| **SSE**    | HTTP GET (EventStream) | 長連線，伺服器推送 | 即時通知、串流輸出       |
+| **Studio** | stdio                  | 行程間通訊         | Claude Desktop、本地開發 |
 
 <br>
 
@@ -318,8 +347,10 @@ class: text-center
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 <div class="section-tag">CASE STUDY · DEMO</div>
@@ -328,12 +359,10 @@ class: text-center
 
 <div class="demo-box mt-8 mx-auto" style="max-width: 700px;">
   <div class="text-4xl">▶</div>
-  <div>此處插入 gitea-map 實際操作錄影</div>
+  <div>此處插入 gitea-mcp 實際操作錄影</div>
   <div class="text-sm opacity-60">建議：HTTP / SSE / Studio 三種模式各示範一次</div>
 </div>
 
----
-layout: default
 ---
 
 # 什麼變了？什麼沒變？
@@ -360,16 +389,16 @@ layout: default
 <div class="section-tag mt-8">概念參考 [1]：Flow 不死，AI 時代 DevOps 的不變本質</div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 <div class="big-num">02</div>
 
 # 真正的瓶頸，開始從「寫程式」變成「設計流程」
 
----
-layout: default
 ---
 
 <div class="section-tag">02</div>
@@ -384,16 +413,16 @@ AI 能完成許多工作，但 Workflow 的設計開始成為新的挑戰。
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 <div class="big-num">03</div>
 
 # 工作的重心正在改變
 
----
-layout: default
 ---
 
 <div class="section-tag">03</div>
@@ -408,16 +437,16 @@ AI 開始接手實作，人類開始負責定義問題、驗證結果與設計�
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 <div class="big-num">04</div>
 
 # 不是所有問題，都只有一個 AI 答案
 
----
-layout: default
 ---
 
 <div class="section-tag">04</div>
@@ -442,8 +471,6 @@ layout: default
   思考：不是所有工作都適合完全交給 AI，人類的判斷力反而變得更重要。
 </div>
 
----
-layout: default
 ---
 
 <div class="section-tag">04 · 案例 CASE STUDY</div>
@@ -481,8 +508,6 @@ layout: default
 </div>
 
 ---
-layout: default
----
 
 <div class="section-tag">04 · 案例 CASE STUDY</div>
 
@@ -519,16 +544,16 @@ layout: default
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 <div class="big-num">05</div>
 
 # AI 越強，軟體工程反而越重要
 
----
-layout: default
 ---
 
 <div class="section-tag">05</div>
@@ -553,8 +578,6 @@ AI 能放大生產力，也會放大軟體工程品質。
 </div>
 
 ---
-layout: default
----
 
 # 參考資料
 
@@ -570,8 +593,10 @@ layout: default
 </div>
 
 ---
+
 layout: center
 class: text-center
+
 ---
 
 # Q&A
