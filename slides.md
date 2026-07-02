@@ -76,9 +76,6 @@ transition: fade
 
 ---
 
-layout: center
-class: text-center
-
 <div class="big-num">01</div>
 
 # AI 開始接手哪些工作？
@@ -383,9 +380,6 @@ Studio 模式會自動透過 `stdio` 與 Claude Desktop 或 Claude.ai 溝通。
 
 ---
 
-layout: center
-class: text-center
-
 # 三種模式比較
 
 <div class="section-tag mb-6">如何選擇，不是看哪個最強，而是看場景需要什麼</div>
@@ -403,9 +397,6 @@ class: text-center
 </div>
 
 ---
-
-layout: center
-class: text-center
 
 <div class="section-tag">CASE STUDY · DEMO</div>
 
@@ -471,6 +462,10 @@ AI 改變了軟體開發的速度與工具，但沒有改變我們真正要解�
   不變的是目標：更頻繁、更快速、持續地交付高品質產品，為客戶帶來價值。
 </div>
 
+<div v-click class="callout mt-3">
+  以前自動化、可觀測性常被視為理想狀態；現在有 AI 輔助，這些能力更像是該要有的基本配備。
+</div>
+
 ---
 
 # Flow：從需求到交付
@@ -497,9 +492,6 @@ AI 改變了軟體開發的速度與工具，但沒有改變我們真正要解�
 </div>
 
 ---
-
-layout: center
-class: text-center
 
 <div class="big-num">02</div>
 
@@ -540,9 +532,6 @@ AI 能完成的工作越來越多，但我也越來越常卡在另一件事：�
 
 ---
 
-layout: center
-class: text-center
-
 <div class="big-num">03</div>
 
 # 工作的重心正在改變
@@ -568,9 +557,6 @@ class: text-center
 <img src="./assets/examples/v-model.png" class="rounded-lg border border-white/20 mt-6 mx-auto block" style="max-height: 380px; object-fit: contain;" />
 
 ---
-
-layout: center
-class: text-center
 
 <div class="big-num">04</div>
 
@@ -680,9 +666,6 @@ class: text-center
 
 ---
 
-layout: center
-class: text-center
-
 <div class="big-num">05</div>
 
 # AI 越強，軟體工程反而越重要
@@ -718,6 +701,35 @@ class: text-center
 
 ---
 
+# 我們可以刻意學習什麼？
+
+如果 AI 讓產出變快，那更值得刻意練習的，會是那些能提高判斷品質與協作品質的能力。
+
+<div class="grid grid-cols-2 gap-4 mt-7">
+  <div class="callout">
+    <div class="section-tag mb-2">定義問題</div>
+    把模糊需求拆成清楚的目標、限制、輸入、輸出與驗收標準。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">設計回饋</div>
+    讓測試、log、metric、review、AI 輔助檢查形成更快的 Feedback loop。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">拆解流程</div>
+    把工作拆成 AI 能穩定處理、人類能有效驗證的小步驟。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">保留判斷</div>
+    練習比較不同答案、辨識風險，並在關鍵決策上負責任地拍板。
+  </div>
+</div>
+
+<div v-click class="callout mt-5">
+  參考觀點：未來的差異不只是「誰比較會用 AI」，而是誰更能把 AI 放進好的流程、好的回饋、好的協作裡。
+</div>
+
+---
+
 # 參考資料
 
 <div class="grid gap-4 mt-8 font-mono">
@@ -732,9 +744,6 @@ class: text-center
 </div>
 
 ---
-
-layout: center
-class: text-center
 
 # Q&A
 
