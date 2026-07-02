@@ -431,15 +431,11 @@ class: text-center
 
 AI 開始接手實作，人類開始負責定義問題、驗證結果與設計流程。
 
-<div class="img-placeholder mt-8">
-  圖片預留區 · IMAGE PLACEHOLDER<br/>
-  <span class="text-xs opacity-60">建議放入：人類 / AI 分工示意圖</span>
-</div>
-
 ---
 
-layout: center
-class: text-center
+以 **V-Model（V 型開發模型）** 來看：左邊是需求與設計，右邊是對應的驗證與測試，中間才是實作。當 AI 接手了中間的實作，人類的重心自然往左右兩端移動——定義問題（左）與驗證結果（右）。
+
+<img src="./assets/examples/v-model.png" class="rounded-lg border border-white/20 mt-6 mx-auto block" style="max-height: 380px; object-fit: contain;" />
 
 ---
 
@@ -477,7 +473,7 @@ class: text-center
 
 # 相近答案的例子
 
-同樣問「Ethan Mollick《共智時代》的四個原則是什麼」，Gemini、ChatGPT、Claude 給出的內容方向一致。
+同樣問「Ethan Mollick《工作者的AI共智模式：讓AI成為第二專長，加速專業升級》的四個原則是什麼」，Gemini、ChatGPT、Claude 給出的內容方向一致。
 
 <div class="grid grid-cols-3 gap-4 mt-4">
 
