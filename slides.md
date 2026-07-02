@@ -5,7 +5,7 @@ background: none
 title: AI 共智時代，我看到的五個改變
 info: |
   ## AI 共智時代，我看到的五個改變
-  分享近期導入 AI 工作流程後，觀察到的五個改變。
+  這是一份近期導入 AI 工作流程後的觀察筆記。
 class: text-center
 transition: fade
 ---
@@ -22,7 +22,7 @@ transition: fade
 
 ---
 
-# 今天想聊的事
+# 今天我想聊的事
 
 <div class="mt-6 grid gap-3 font-mono text-lg">
   <div><span class="section-tag mr-3">00</span> 與 AI 合作：先建立共同認知</div>
@@ -38,6 +38,8 @@ transition: fade
 
 # 書籍推薦
 
+這次觀察的起點，是我開始把 AI 當成一起工作的夥伴，而不只是查詢工具。
+
 <div class="flex">
 <img src="./assets/examples/book.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
 <img src="./assets/examples/book2.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
@@ -47,13 +49,29 @@ transition: fade
 
 # 與 AI 合作：先建立共同認知
 
-以 Ethan Mollick《工作者的AI共智模式：讓AI成為第二專長，加速專業升級》(Co-Intelligence) 提出的四個核心原則作為開場。
+我想先借用 Ethan Mollick《工作者的AI共智模式：讓AI成為第二專長，加速專業升級》（Co-Intelligence）的四個原則，建立今天的共同語言。
 
-<div class="grid grid-cols-2 gap-4 mt-8">
-  <div class="callout">永遠邀請 AI 上桌<br/><span class="text-sm opacity-70">Always invite AI to the table</span></div>
-  <div class="callout">保持人在迴圈中<br/><span class="text-sm opacity-70">Keep a human in the loop</span></div>
-  <div class="callout">把 AI 當人看待，並告訴它扮演什麼角色<br/><span class="text-sm opacity-70">Treat AI like a person</span></div>
-  <div class="callout">假設這是你會用到最差的一次 AI<br/><span class="text-sm opacity-70">This is the worst AI you'll ever use</span></div>
+<div class="grid grid-cols-2 gap-4 mt-6">
+  <div class="callout">
+    <div class="section-tag mb-2">Always invite AI to the table</div>
+    永遠邀請 AI 上桌，先問問它能不能幫忙拆問題、補盲點。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">Keep a human in the loop</div>
+    保持人在迴圈中，重要決策與最後驗證仍然由人負責。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">Treat AI like a person</div>
+    把 AI 當成協作者，清楚告訴它角色、背景、限制與輸出格式。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">This is the worst AI you'll ever use</div>
+    假設今天用到的是最差的一次 AI，流程要能隨著模型進步而升級。
+  </div>
+</div>
+
+<div v-click class="callout mt-5">
+  這四句話也是後面五個觀察的底層前提：AI 要被納入工作流，但人要設計邊界與驗證方式。
 </div>
 
 ---
@@ -61,11 +79,15 @@ transition: fade
 layout: center
 class: text-center
 
----
-
 <div class="big-num">01</div>
 
 # AI 開始接手哪些工作？
+
+<div class="section-tag mt-6">CHANGE 01</div>
+
+<div class="text-xl opacity-75 mt-6">
+  我先從「低風險、重複性高、容易驗證」的工作開始導入 AI。
+</div>
 
 ---
 
@@ -73,11 +95,29 @@ class: text-center
 
 # AI 開始接手哪些工作？
 
-分享近期導入 AI 的工作，以及哪些工作開始適合交給 AI。
+第一個改變，是我開始把一些工作先交給 AI 做，再由人來判斷與收斂。
 
-<div class="img-placeholder mt-8">
-  圖片預留區 · IMAGE PLACEHOLDER<br/>
-  <span class="text-xs opacity-60">建議放入：工作項目 / Before-After 對照</span>
+<div class="grid grid-cols-2 gap-4 mt-8">
+  <div class="callout">
+    <div class="section-tag mb-3">適合交給 AI</div>
+    <ul class="space-y-2">
+      <li>會議摘要、issue 轉寫、資料整理</li>
+      <li>文件初稿、SOP 草稿、格式轉換</li>
+      <li>可規則化、可驗證、重複性高的工作</li>
+    </ul>
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">先保留給人類</div>
+    <ul class="space-y-2">
+      <li>高風險決策與最後拍板</li>
+      <li>需要脈絡判斷與跨部門協調</li>
+      <li>目標還不清楚、需要先定義問題的任務</li>
+    </ul>
+  </div>
+</div>
+
+<div v-click class="callout mt-6">
+  我的做法是：先從低風險、重複性高、容易檢查的工作開始，再慢慢往更複雜的流程推進。
 </div>
 
 ---
@@ -86,7 +126,7 @@ class: text-center
 
 # 以 Claude Skills 為例
 
-把重複的工作流程寫成 Skill，AI 會自動判斷什麼時候該用、怎麼用。
+我把重複的工作流程寫成 Skill，讓 AI 自己判斷什麼時候該用、怎麼用。
 
 <div class="flex gap-2 mt-6">
 <img src="./assets/examples/skills-in-claude.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
@@ -99,7 +139,7 @@ class: text-center
 
 # 以 gitea-mcp 為例
 
-一個實際導入 AI 工作流程的例子：把 Gitea 整合進 AI 工作流程的 MCP Server。
+另一個例子，是把 Gitea 整合進 AI 工作流程，讓 AI 不只回答問題，也能直接讀取專案脈絡。
 
 ---
 
@@ -110,6 +150,9 @@ Prompt:
 ```
 
 <br>
+
+這裡的重點不只是「讓 AI 讀到內容」，而是讓 AI 走完一段可重複的流程：讀取、整理、輸出、回寫。
+
 <div class="flex gap-2">
 <img src="./assets/examples/gitea-mcp-use.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
 <img src="./assets/examples/gitea-view-online.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
@@ -119,10 +162,25 @@ Prompt:
 
 # gitea-mcp
 
-將 Gitea 整合進 AI 工作流程的 MCP Server
+把 Gitea 帶進 AI 工作流程的 MCP Server
+
+<div class="grid grid-cols-3 gap-4 mt-10">
+  <div class="callout">
+    <div class="section-tag mb-3">讀取脈絡</div>
+    讓 AI 直接看 repo、issue、PR、commit，而不是只靠我們手動貼內容。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">執行任務</div>
+    把搜尋、整理、建立 issue、更新狀態這類動作接進同一段工作流程。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">保留驗證</div>
+    AI 可以先處理，但最後仍要回到專案脈絡中確認結果是否正確。
+  </div>
+</div>
 
 <div class="abs-br m-6 text-xl opacity-50">
-  三種運行模式
+  接下來看三種運行模式
 </div>
 
 ---
@@ -130,11 +188,9 @@ Prompt:
 layout: two-cols
 layoutClass: gap-8
 
----
-
 # gitea-mcp 是什麼？
 
-**gitea-mcp** 是一個 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) Server，讓 AI 助手能夠直接與 Gitea 倉庫互動。
+**gitea-mcp** 是一個 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) Server。對我來說，它的價值是讓 AI 助手能直接和 Gitea 倉庫互動。
 
 <br>
 
@@ -175,7 +231,7 @@ npx gitea-mcp --mode studio
 
 # HTTP 模式
 
-最基本的運行方式，透過標準 HTTP 請求與 MCP 客戶端溝通。
+HTTP 是最直覺的運行方式，透過標準 HTTP 請求與 MCP 客戶端溝通。
 
 <div class="grid grid-cols-2 gap-6 mt-4">
 <div>
@@ -225,7 +281,7 @@ Client → HTTP POST /mcp → gitea-mcp
 
 # SSE 模式
 
-使用 Server-Sent Events，讓 Server 能主動推送即時事件給客戶端。
+SSE 適合需要持續連線的情境，Server 可以主動把即時事件推送給客戶端。
 
 <div class="grid grid-cols-2 gap-6 mt-4">
 <div>
@@ -277,7 +333,7 @@ Client → GET /sse (保持連線)
 
 # Studio 模式
 
-整合至 Claude.ai Studio，提供視覺化介面直接測試與使用 gitea-mcp 工具。
+Studio 模式比較適合開發與展示，可以在視覺化介面中直接測試與使用 gitea-mcp 工具。
 
 <div class="grid grid-cols-2 gap-6 mt-4">
 <div>
@@ -330,9 +386,9 @@ Studio 模式會自動透過 `stdio` 與 Claude Desktop 或 Claude.ai 溝通。
 layout: center
 class: text-center
 
----
-
 # 三種模式比較
+
+<div class="section-tag mb-6">如何選擇，不是看哪個最強，而是看場景需要什麼</div>
 
 | 模式       | 傳輸協定               | 連線方式           | 適用情境                 |
 | ---------- | ---------------------- | ------------------ | ------------------------ |
@@ -343,7 +399,7 @@ class: text-center
 <br>
 
 <div v-click class="text-lg opacity-70">
-  根據你的使用環境選擇最合適的模式
+  實務上，我會依照使用場景選擇模式，而不是先預設某一種最好
 </div>
 
 ---
@@ -351,16 +407,14 @@ class: text-center
 layout: center
 class: text-center
 
----
-
 <div class="section-tag">CASE STUDY · DEMO</div>
 
 # 🎬 實機 DEMO
 
 <div class="demo-box mt-8 mx-auto" style="max-width: 700px;">
   <div class="text-4xl">▶</div>
-  <div>此處插入 gitea-mcp 實際操作錄影</div>
-  <div class="text-sm opacity-60">建議：HTTP / SSE / Studio 三種模式各示範一次</div>
+  <div>接下來我會用 gitea-mcp 走一次實際操作流程</div>
+  <div class="text-sm opacity-60">從 issue 讀取，到整理成 Markdown，再回到專案脈絡中檢查</div>
 </div>
 
 ---
@@ -370,19 +424,19 @@ class: text-center
 <div class="grid gap-5 mt-8">
   <div class="flex items-center gap-4">
     <div class="badge badge-same">目標與挑戰 不變</div>
-    <div>如何快速、正確地把問題解決掉，交付有價值的軟體。</div>
+    <div>我們還是要快速、正確地解決問題，交付真正有價值的軟體。</div>
   </div>
   <div class="flex items-center gap-4">
     <div class="badge badge-same">原則與本質 不變</div>
-    <div>Clean Code、測試、命名、重構、架構設計、Domain Knowledge，仍然決定最終品質。</div>
+    <div>Clean Code、測試、命名、重構、架構設計、Domain Knowledge，仍然會決定最後品質。</div>
   </div>
   <div class="flex items-center gap-4">
     <div class="badge badge-changed">瓶頸與限制 變了</div>
-    <div>瓶頸從「寫程式」轉移到「設計 Workflow」。</div>
+    <div>我感受到的瓶頸，正在從「寫程式」轉移到「設計 Workflow」。</div>
   </div>
   <div class="flex items-center gap-4">
     <div class="badge badge-changed">基準與基礎 變了</div>
-    <div>工作重心從「動手實作」變成「定義問題、驗證結果」，人類判斷力的門檻反而提高。</div>
+    <div>工作重心從「動手實作」移向「定義問題、驗證結果」，人類判斷力的門檻反而提高。</div>
   </div>
 </div>
 
@@ -390,26 +444,56 @@ class: text-center
 
 ---
 
-layout: center
-class: text-center
+# Flow 不死：DevOps 的四個不變本質
+
+AI 改變了軟體開發的速度與工具，但沒有改變我們真正要解決的問題。
+
+<div class="grid grid-cols-2 gap-4 mt-7">
+  <div class="callout">
+    <div class="section-tag mb-2">Flow</div>
+    讓需求到交付的路徑暢通，看見整體流程裡的瓶頸與浪費。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">Feedback</div>
+    讓資訊能被即時看見，問題能被快速顯現與檢驗。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">Automation</div>
+    把規則明確、定期重複、可檢核的事交給機器。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-2">Collaboration</div>
+    消除人與人、人與流程、人與工具之間的摩擦，放大集體能力。
+  </div>
+</div>
+
+<div v-click class="callout mt-5">
+  不變的是目標：更頻繁、更快速、持續地交付高品質產品，為客戶帶來價值。
+</div>
 
 ---
 
-<div class="big-num">02</div>
+# Flow：從需求到交付
 
-# 真正的瓶頸，開始從「寫程式」變成「設計流程」
+在 AI 時代，我會更在意一件事：整條價值流是不是看得見、流得動、回饋夠快。
 
----
+<div class="grid grid-cols-3 gap-4 mt-8">
+  <div class="callout">
+    <div class="section-tag mb-3">看見流程</div>
+    用 VSM 或類似方式，把需求、開發、測試、部署、回饋串成一張圖。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">找出瓶頸</div>
+    系統變快後，瓶頸會逐層浮現：需求、環境、測試、審查、協作都可能卡住。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">加快回饋</div>
+    Log、metric、測試、review、AI 輔助分析，都是不同頻率與角度的 Feedback。
+  </div>
+</div>
 
-<div class="section-tag">02</div>
-
-# 真正的瓶頸，開始從「寫程式」變成「設計流程」
-
-AI 能完成許多工作，但 Workflow 的設計開始成為新的挑戰。
-
-<div class="img-placeholder mt-8">
-  圖片預留區 · IMAGE PLACEHOLDER<br/>
-  <span class="text-xs opacity-60">建議放入：Workflow 設計示意圖</span>
+<div v-click class="callout mt-6">
+  系統越快，承擔的風險就越高，也就需要更快速、更頻繁的回饋。
 </div>
 
 ---
@@ -417,11 +501,57 @@ AI 能完成許多工作，但 Workflow 的設計開始成為新的挑戰。
 layout: center
 class: text-center
 
+<div class="big-num">02</div>
+
+# 真正的瓶頸，開始從「寫程式」變成「設計流程」
+
+<div class="section-tag mt-6">CHANGE 02</div>
+
+<div class="text-xl opacity-75 mt-6">
+  當 AI 變快，慢下來的地方反而是：流程怎麼拆、工具怎麼接、結果怎麼驗。
+</div>
+
 ---
+
+<div class="section-tag">02</div>
+
+# 真正的瓶頸，開始從「寫程式」變成「設計流程」
+
+AI 能完成的工作越來越多，但我也越來越常卡在另一件事：怎麼把 Workflow 設計好。
+
+<div class="grid grid-cols-3 gap-4 mt-8">
+  <div class="callout">
+    <div class="section-tag mb-3">1. 定義輸入</div>
+    先說清楚資料來源、限制、格式與成功標準。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">2. 串接工具</div>
+    把搜尋、整理、執行、回寫接成一段穩定流程。
+  </div>
+  <div class="callout">
+    <div class="section-tag mb-3">3. 驗證輸出</div>
+    讓人類能快速檢查、修正與回饋，形成閉環。
+  </div>
+</div>
+
+<div class="callout mt-6">
+  所以瓶頸不再只是「會不會寫」，而是「能不能把工作拆成 AI 可以穩定完成、而且人類能有效驗證的流程」。
+</div>
+
+---
+
+layout: center
+class: text-center
 
 <div class="big-num">03</div>
 
 # 工作的重心正在改變
+
+<div class="section-tag mt-6">CHANGE 03</div>
+
+<div class="text-xl opacity-75 mt-6">
+  實作不再是唯一核心，定義問題與驗證結果開始變成更關鍵的能力。
+</div>
 
 ---
 
@@ -429,19 +559,28 @@ class: text-center
 
 # 工作的重心正在改變
 
-AI 開始接手實作，人類開始負責定義問題、驗證結果與設計流程。
+當 AI 開始接手一部分實作，人類的工作重心就會往前後兩端移動：定義問題、設計流程、驗證結果。
 
 ---
 
-以 **V-Model（V 型開發模型）** 來看：左邊是需求與設計，右邊是對應的驗證與測試，中間才是實作。當 AI 接手了中間的實作，人類的重心自然往左右兩端移動——定義問題（左）與驗證結果（右）。
+如果用 **V-Model（V 型開發模型）** 來看，左邊是需求與設計，右邊是對應的驗證與測試，中間才是實作。當 AI 接手更多中間的實作，人類的重心自然會往左右兩端移動：定義問題（左）與驗證結果（右）。
 
 <img src="./assets/examples/v-model.png" class="rounded-lg border border-white/20 mt-6 mx-auto block" style="max-height: 380px; object-fit: contain;" />
 
 ---
 
+layout: center
+class: text-center
+
 <div class="big-num">04</div>
 
 # 不是所有問題，都只有一個 AI 答案
+
+<div class="section-tag mt-6">CHANGE 04</div>
+
+<div class="text-xl opacity-75 mt-6">
+  AI 的答案不是單一真理，而是一組需要比較、驗證與判斷的候選方案。
+</div>
 
 ---
 
@@ -449,9 +588,9 @@ AI 開始接手實作，人類開始負責定義問題、驗證結果與設計�
 
 # 不是所有問題，都只有一個 AI 答案
 
-不同 AI 模型、不同 Prompt，甚至不同 Context，都可能得到不同的結果。
+第四個改變，是我開始更清楚感受到：不同模型、不同 Prompt，甚至不同 Context，都可能帶來不同結果。
 
-例如：
+我會特別留意幾個問題：
 
 <v-clicks>
 
@@ -464,7 +603,7 @@ AI 開始接手實作，人類開始負責定義問題、驗證結果與設計�
 </v-clicks>
 
 <div v-click class="callout mt-6">
-  思考：不是所有工作都適合完全交給 AI，人類的判斷力反而變得更重要。
+  我的結論是：不是所有工作都適合完全交給 AI，人類的判斷力反而變得更重要。
 </div>
 
 ---
@@ -473,7 +612,7 @@ AI 開始接手實作，人類開始負責定義問題、驗證結果與設計�
 
 # 相近答案的例子
 
-同樣問「Ethan Mollick《工作者的AI共智模式：讓AI成為第二專長，加速專業升級》的四個原則是什麼」，Gemini、ChatGPT、Claude 給出的內容方向一致。
+當我問「Ethan Mollick《工作者的AI共智模式：讓AI成為第二專長，加速專業升級》的四個原則是什麼」，Gemini、ChatGPT、Claude 給出的方向很接近。
 
 <div class="grid grid-cols-3 gap-4 mt-4">
 
@@ -509,7 +648,7 @@ AI 開始接手實作，人類開始負責定義問題、驗證結果與設計�
 
 # 答案不一樣的例子
 
-同樣問「如何正確的 code review 來減少 bug」，Gemini、ChatGPT、Claude 切入的角度明顯不同。
+但當我問「如何正確地做 code review 來減少 bug」，Gemini、ChatGPT、Claude 的切入角度就明顯不同。
 
 <div class="grid grid-cols-3 gap-4 mt-4">
 
@@ -544,11 +683,15 @@ AI 開始接手實作，人類開始負責定義問題、驗證結果與設計�
 layout: center
 class: text-center
 
----
-
 <div class="big-num">05</div>
 
 # AI 越強，軟體工程反而越重要
+
+<div class="section-tag mt-6">CHANGE 05</div>
+
+<div class="text-xl opacity-75 mt-6">
+  AI 會加速產出，也會放大系統裡原本好的或不好的工程習慣。
+</div>
 
 ---
 
@@ -556,9 +699,9 @@ class: text-center
 
 # AI 越強，軟體工程反而越重要
 
-AI 能放大生產力，也會放大軟體工程品質。
+最後一個觀察是：AI 會放大生產力，也會放大我們原本的工程品質。
 
-例如：
+這些基本功會變得更重要：
 
 <div class="grid grid-cols-3 gap-3 mt-6 font-mono text-center">
   <div v-click class="callout">Clean Code</div>
@@ -570,7 +713,7 @@ AI 能放大生產力，也會放大軟體工程品質。
 </div>
 
 <div v-click class="callout mt-6">
-  思考：AI 可以協助實作，但好的軟體工程，仍然決定最終品質。
+  我的體會是：AI 可以協助實作，但好的軟體工程，仍然決定最終品質。
 </div>
 
 ---
@@ -593,10 +736,14 @@ AI 能放大生產力，也會放大軟體工程品質。
 layout: center
 class: text-center
 
----
-
 # Q&A
 
-<div class="text-xl opacity-70 mt-4">大家最近看到哪些 AI 帶來的改變？</div>
+<div class="text-xl opacity-70 mt-4">你最近看到哪些 AI 帶來的改變？</div>
 
-<div class="section-tag mt-12">THANKS</div>
+<div class="grid grid-cols-3 gap-4 mt-10">
+  <div class="callout">哪些工作已經可以交給 AI？</div>
+  <div class="callout">哪些地方反而更需要人判斷？</div>
+  <div class="callout">你的團隊下一步想先改哪個流程？</div>
+</div>
+
+<div class="section-tag mt-10">THANKS</div>
