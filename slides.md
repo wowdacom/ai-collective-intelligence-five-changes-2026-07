@@ -2,9 +2,9 @@
 theme: default
 colorSchema: dark
 background: none
-title: AI 共智時代，我看到的五個改變
+title: AI 共智時代，我看到的幾個改變
 info: |
-  ## AI 共智時代，我看到的五個改變
+  ## AI 共智時代，我看到的幾個改變
   這是一份近期導入 AI 工作流程後的觀察筆記。
 class: text-center
 transition: fade
@@ -12,9 +12,9 @@ transition: fade
 
 # AI 共智時代
 
-### 我看到的五個改變
+### 我看到的幾個改變
 
-<div class="section-tag mt-6">OBSERVATIONS</div>
+<div class="section-tag mt-6">這次觀察的起點，是把 AI 當成一起工作的夥伴，而不只是查詢工具開始。</div>
 
 <div @click="$slidev.nav.next" class="mt-12 py-1" hover:bg="white op-10">
   Next <carbon:arrow-right />
@@ -32,17 +32,6 @@ transition: fade
   <div><span class="section-tag mr-3">04</span> 不是所有問題，都只有一個 AI 答案</div>
   <div><span class="section-tag mr-3">05</span> AI 越強，軟體工程反而越重要</div>
   <div><span class="section-tag mr-3">Q&A</span> 你看到哪些改變？</div>
-</div>
-
----
-
-# 書籍推薦
-
-這次觀察的起點，是我開始把 AI 當成一起工作的夥伴，而不只是查詢工具。
-
-<div class="flex">
-<img src="./assets/examples/book.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
-<img src="./assets/examples/book2.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
 </div>
 
 ---
@@ -71,7 +60,23 @@ transition: fade
 </div>
 
 <div v-click class="callout mt-5">
-  這四句話也是後面五個觀察的底層前提：AI 要被納入工作流，但人要設計邊界與驗證方式。
+  這四句話也是後面幾個觀察的底層前提：AI 要被納入工作流，但人要進行決策、設計邊界與驗證方式。
+</div>
+
+---
+
+<div class="section-tag">00 · 案例 CASE STUDY</div>
+
+# 故事，從這裡開始
+
+<div class="grid grid-cols-2 gap-10 mt-10 items-center">
+  <div>
+    <p class="text-lg opacity-80 leading-relaxed">有一天，同事丟了一份用 AI 協作完成的專案問題改善方案，我看到後的第一反應是……</p>
+    <div class="callout mt-6 text-xl">
+      OS：「怎麼辦，這絕對不是人類寫的......」
+    </div>
+  </div>
+  <img src="./assets/examples/issue-create.png" class="rounded-lg border border-white/20 mx-auto block" style="max-height: 360px; object-fit: contain;" />
 </div>
 
 ---
@@ -83,8 +88,9 @@ transition: fade
 <div class="section-tag mt-6">CHANGE 01</div>
 
 <div class="text-xl opacity-75 mt-6">
-  我先從「低風險、重複性高、容易驗證」的工作開始導入 AI。
+  原本從「低風險、重複性高、容易驗證」的工作開始導入 AI，但水位隨著時間開始升高。
 </div>
+<img src="./assets/examples/v-model.png" class="rounded-lg border border-white/20 mt-6 mx-auto block" style="max-height: 200px; object-fit: contain;" />
 
 ---
 
@@ -92,38 +98,40 @@ transition: fade
 
 # AI 開始接手哪些工作？
 
-第一個改變，是我開始把一些工作先交給 AI 做，再由人來判斷與收斂。
+第一個改變，AI 從資料查詢工具變成提供解決方案的協作者。
 
 <div class="grid grid-cols-2 gap-4 mt-8">
   <div class="callout">
-    <div class="section-tag mb-3">適合交給 AI</div>
+    <div class="section-tag mb-3"> AI幫你</div>
     <ul class="space-y-2">
-      <li>會議摘要、issue 轉寫、資料整理</li>
-      <li>文件初稿、SOP 草稿、格式轉換</li>
-      <li>可規則化、可驗證、重複性高的工作</li>
+      <li>內容摘要、issue 撰寫、資料整理</li>
+      <li>規格文件初稿、SOP 草稿</li>
+      <li>資料格式轉換、語言轉換</li>
+      <li>可規則化、可驗證、重複性高的工作 <br><span class="opacity-70 text-sm">例：Code Review 檢查、單元測試產生、報表格式轉換</span>
+      </li>
     </ul>
   </div>
   <div class="callout">
     <div class="section-tag mb-3">先保留給人類</div>
     <ul class="space-y-2">
-      <li>高風險決策與最後拍板</li>
-      <li>需要脈絡判斷與跨部門協調</li>
+      <li>高風險決策與最後拍板<br><span class="opacity-70 text-sm">例如：硬體資源配置、檔案管理流程</span></li>
+      <li>需求的脈絡判斷與跨部門協調</li>
       <li>目標還不清楚、需要先定義問題的任務</li>
     </ul>
   </div>
 </div>
 
 <div v-click class="callout mt-6">
-  我的做法是：先從低風險、重複性高、容易檢查的工作開始，再慢慢往更複雜的流程推進。
+  新的協作方式：人與人、人與AI、AI與AI
 </div>
 
 ---
 
 <div class="section-tag">01 · 案例 CASE STUDY</div>
 
-# 以 Claude Skills 為例
+# 以 Claude Skills 為例進行內容摘要
 
-我把重複的工作流程寫成 Skill，讓 AI 自己判斷什麼時候該用、怎麼用。
+試著把重複的工作流程寫成 Skill，讓 AI 自己判斷什麼時候該用、怎麼用。
 
 <div class="flex gap-2 mt-6">
 <img src="./assets/examples/skills-in-claude.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
@@ -134,21 +142,37 @@ transition: fade
 
 <div class="section-tag">01 · 案例 CASE STUDY</div>
 
-# 以 gitea-mcp 為例
+# 以 gitea-mcp + Skill 進行 local 端 code review 自動化流程
 
-另一個例子，是把 Gitea 整合進 AI 工作流程，讓 AI 不只回答問題，也能直接讀取專案脈絡。
+這個案例展示的是：把特定 repo 的 PR 檔案上下文抓取，和 Skill 的流程判斷能力結合起來，讓 local 端 code review 可以自動化執行，並且回寫入留言。
+
+Command:
+
+```
+1. 設定 token
+2. claude mcp add gite-mcp -- C:\Users\user\Desktop\program2026\gitea-mcp\gitea-mcp.exe --H
+https://gitea.housefun.com.tw --T [token] --p 9527
+3. claude mcp list
+```
 
 ---
 
-Prompt:
+# gitea token 權限設定
 
-```
-請用 gitea-mcp 工具幫我抓取這個 issue 至 issue 資料夾，並儲存成 md 檔。
-```
+<img src="./assets/examples/gitea-token設定.png" class="rounded-lg border border-white/20 mt-6 mx-auto block" style="max-height: 200px; object-fit: contain;" />
 
-<br>
+---
 
-這裡的重點不只是「讓 AI 讀到內容」，而是讓 AI 走完一段可重複的流程：讀取、整理、輸出、回寫。
+# 使用 cli 介面
+
+<div class="flex gap-2">
+<img src="./assets/examples/gitea-mcp設定.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+<img src="./assets/examples/gitea-mcp-in-cli.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+</div>
+
+---
+
+# 使用 VS Code
 
 <div class="flex gap-2">
 <img src="./assets/examples/gitea-mcp-use.png" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
@@ -157,7 +181,7 @@ Prompt:
 
 ---
 
-# gitea-mcp
+# gitea-mcp 小結論
 
 把 Gitea 帶進 AI 工作流程的 MCP Server
 
@@ -172,241 +196,64 @@ Prompt:
   </div>
   <div class="callout">
     <div class="section-tag mb-3">保留驗證</div>
-    AI 可以先處理，但最後仍要回到專案脈絡中確認結果是否正確。
+    AI 可以先處理草稿或發想，之後無論存成 MD 檔或 terminal 介面讀取，最後仍要回到專案需求中確認結果是否正確。
   </div>
 </div>
 
-<div class="abs-br m-6 text-xl opacity-50">
-  接下來看三種運行模式
-</div>
-
 ---
 
-layout: two-cols
-layoutClass: gap-8
+# gitea-mcp
 
-# gitea-mcp 是什麼？
+**gitea-mcp** 是一個 MCP Server，讓 AI 透過 MCP 工具直接與 Gitea 倉庫互動。
 
-**gitea-mcp** 是一個 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) Server。對我來說，它的價值是讓 AI 助手能直接和 Gitea 倉庫互動。
+## 🚧 安裝
+
+如果選擇從原始碼建置，先安裝 Go 和 make：
+
+```bash
+git clone https://gitea.com/gitea/gitea-mcp.git
+cd gitea-mcp
+make install
+```
 
 <br>
 
-### 核心功能
+### 加入 PATH
 
-- 📁 瀏覽倉庫檔案與目錄結構
-- 🔍 搜尋程式碼與 Issues
-- 🔀 查看 Pull Requests 與 Commits
-- 📝 建立與更新 Issues
-- 🏷️ 管理 Labels 與 Milestones
+建置或下載完成後，可將執行檔複製到系統 PATH 目錄，例如：
 
-::right::
+```bash
+cp gitea-mcp /usr/local/bin/
+```
 
-<div class="mt-8">
+---
 
-### 支援三種模式
+## 三種模式
 
 ```
 gitea-mcp
-├── HTTP Mode     ← 傳統請求/回應
-├── SSE Mode      ← 即時串流事件
-└── Studio Mode   ← 視覺化介面
+├── HTTP Mode // 需啟動 server
+├── SSE Mode
+└── Studio Mode //可直接需要時才執行
 ```
 
 <br>
-
-### 快速安裝
-
-```bash
-npx gitea-mcp --mode http
-npx gitea-mcp --mode sse
-npx gitea-mcp --mode studio
-```
-
-</div>
-
----
-
-# HTTP 模式
-
-HTTP 是最直覺的運行方式，透過標準 HTTP 請求與 MCP 客戶端溝通。
-
-<div class="grid grid-cols-2 gap-6 mt-4">
-<div>
-
-### 適合場景
-
-- CI/CD 流程整合
-- 腳本自動化呼叫
-- 無持久連線需求的環境
-
-### 啟動方式
+## HTTP Mode
 
 ```bash
-gitea-mcp --mode http \
+./gitea-mcp --mode http \
   --port 3000 \
   --gitea-url https://gitea.example.com \
   --token YOUR_API_TOKEN
 ```
 
-</div>
-<div>
-
-### MCP 設定範例
-
-```json
-{
-  "mcpServers": {
-    "gitea-mcp": {
-      "transport": "http",
-      "url": "http://localhost:3000/mcp"
-    }
-  }
-}
-```
-
-### 運作流程
-
-```
-Client → HTTP POST /mcp → gitea-mcp
-       ←   JSON Response  ←
-```
-
-</div>
-</div>
-
 ---
 
-# SSE 模式
+### 使用 gitea-mcp 與直接 fetch 頁面 / Gitea API 的差異
 
-SSE 適合需要持續連線的情境，Server 可以主動把即時事件推送給客戶端。
-
-<div class="grid grid-cols-2 gap-6 mt-4">
-<div>
-
-### 適合場景
-
-- 需要即時通知（Push Event）
-- 長時間執行的操作（如 CI 狀態追蹤）
-- 支援串流回應的 MCP 客戶端
-
-### 啟動方式
-
-```bash
-gitea-mcp --mode sse \
-  --port 3001 \
-  --gitea-url https://gitea.example.com \
-  --token YOUR_API_TOKEN
-```
-
-</div>
-<div>
-
-### MCP 設定範例
-
-```json
-{
-  "mcpServers": {
-    "gitea-mcp": {
-      "transport": "sse",
-      "url": "http://localhost:3001/sse"
-    }
-  }
-}
-```
-
-### 運作流程
-
-```
-Client → GET /sse (保持連線)
-       ← event: message    ←
-       ← event: tool_result ←
-       ← event: done        ←
-```
-
-</div>
-</div>
-
----
-
-# Studio 模式
-
-Studio 模式比較適合開發與展示，可以在視覺化介面中直接測試與使用 gitea-mcp 工具。
-
-<div class="grid grid-cols-2 gap-6 mt-4">
-<div>
-
-### 適合場景
-
-- 開發與測試階段
-- 非技術使用者操作
-- 在 Claude.ai 介面中直接使用
-
-### 啟動方式
-
-```bash
-gitea-mcp --mode studio \
-  --gitea-url https://gitea.example.com \
-  --token YOUR_API_TOKEN
-```
-
-Studio 模式會自動透過 `stdio` 與 Claude Desktop 或 Claude.ai 溝通。
-
-</div>
-<div>
-
-### Claude Desktop 設定
-
-```json
-{
-  "mcpServers": {
-    "gitea-mcp": {
-      "command": "npx",
-      "args": [
-        "gitea-mcp",
-        "--mode",
-        "studio",
-        "--gitea-url",
-        "https://gitea.example.com",
-        "--token",
-        "YOUR_TOKEN"
-      ]
-    }
-  }
-}
-```
-
-</div>
-</div>
-
----
-
-# 三種模式比較
-
-<div class="section-tag mb-6">如何選擇，不是看哪個最強，而是看場景需要什麼</div>
-
-| 模式       | 傳輸協定               | 連線方式           | 適用情境                 |
-| ---------- | ---------------------- | ------------------ | ------------------------ |
-| **HTTP**   | HTTP POST              | 短連線，請求/回應  | 自動化腳本、CI/CD        |
-| **SSE**    | HTTP GET (EventStream) | 長連線，伺服器推送 | 即時通知、串流輸出       |
-| **Studio** | stdio                  | 行程間通訊         | Claude Desktop、本地開發 |
-
-<br>
-
-<div v-click class="text-lg opacity-70">
-  實務上，我會依照使用場景選擇模式，而不是先預設某一種最好
-</div>
-
----
-
-<div class="section-tag">CASE STUDY · DEMO</div>
-
-# 🎬 實機 DEMO
-
-<div class="demo-box mt-8 mx-auto" style="max-width: 700px;">
-  <div class="text-4xl">▶</div>
-  <div>接下來我會用 gitea-mcp 走一次實際操作流程</div>
-  <div class="text-sm opacity-60">從 issue 讀取，到整理成 Markdown，再回到專案脈絡中檢查</div>
-</div>
+- gitea-mcp 提供 AI 可執行的工具介面，不僅是抓資料，還能直接執行搜尋、建立、更新等操作。
+- 直接 fetch 頁面通常只拿到純內容，AI 需要自行解析 HTML / JSON，且流程不易重複或自動化。
+- Gitea API 雖然可以取得資料，但 gitea-mcp 將 Gitea 功能包成 AI 可直接呼叫的完整流程工具。
 
 ---
 
@@ -432,6 +279,10 @@ Studio 模式會自動透過 `stdio` 與 Claude Desktop 或 Claude.ai 溝通。
 </div>
 
 <div class="section-tag mt-8">概念參考 [1]：Flow 不死，AI 時代 DevOps 的不變本質</div>
+
+---
+
+<img src="./assets/examples/flow.png" class="rounded-lg border border-white/20" style=" object-fit: contain; width: 100%;" />
 
 ---
 
@@ -532,6 +383,10 @@ AI 能完成的工作越來越多，但我也越來越常卡在另一件事：�
 
 ---
 
+<img src="./assets/examples/資源爆炸問題.png" class="rounded-lg border border-white/20" style=" object-fit: contain; width: 100%;" />
+
+---
+
 <div class="big-num">03</div>
 
 # 工作的重心正在改變
@@ -576,7 +431,7 @@ AI 能完成的工作越來越多，但我也越來越常卡在另一件事：�
 
 第四個改變，是我開始更清楚感受到：不同模型、不同 Prompt，甚至不同 Context，都可能帶來不同結果。
 
-我會特別留意幾個問題：
+可以特別留意幾個問題：
 
 <v-clicks>
 
@@ -589,7 +444,7 @@ AI 能完成的工作越來越多，但我也越來越常卡在另一件事：�
 </v-clicks>
 
 <div v-click class="callout mt-6">
-  我的結論是：不是所有工作都適合完全交給 AI，人類的判斷力反而變得更重要。
+  結論是：不是所有工作都能完全交給 AI，人類的判斷力反而變得更重要。
 </div>
 
 ---
@@ -745,6 +600,15 @@ AI 能完成的工作越來越多，但我也越來越常卡在另一件事：�
 
 ---
 
+# 書籍推薦
+
+<div class="flex">
+<img src="./assets/examples/book.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+<img src="./assets/examples/book2.jpg" class="rounded-lg border border-white/20" style="max-height: 380px; object-fit: contain; width: 50%;" />
+</div>
+
+---
+
 # Q&A
 
 <div class="text-xl opacity-70 mt-4">你最近看到哪些 AI 帶來的改變？</div>
@@ -752,7 +616,7 @@ AI 能完成的工作越來越多，但我也越來越常卡在另一件事：�
 <div class="grid grid-cols-3 gap-4 mt-10">
   <div class="callout">哪些工作已經可以交給 AI？</div>
   <div class="callout">哪些地方反而更需要人判斷？</div>
-  <div class="callout">你的團隊下一步想先改哪個流程？</div>
+  <div class="callout">團隊下一步想先改哪個流程？</div>
 </div>
 
 <div class="section-tag mt-10">THANKS</div>
